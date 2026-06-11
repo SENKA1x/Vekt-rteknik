@@ -1,0 +1,6 @@
+{
+  "name": "Bilgisayar Teknik Servis",
+  "description": "Bilgisayar tamir ve teknik servis hizmetleri için etkileşimli, Türkçe demo web sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
